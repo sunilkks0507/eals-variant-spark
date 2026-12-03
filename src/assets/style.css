@@ -137,7 +137,7 @@ button, input, select, textarea { font: inherit; }
 .hero__art .doodle--squiggle { width: 150px; bottom: 6px; right: 6%; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .polaroid { position: absolute; display: block; width: 52%; background: #fff; border: var(--bw) solid var(--ink); border-radius: var(--radius); box-shadow: var(--sh-lg); padding: 10px 10px 0; text-decoration: none; color: var(--ink); transition: transform .25s ease, box-shadow .2s; }
-.polaroid img { width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: 12px; border: 2px solid var(--ink); mix-blend-mode: multiply; }
+.polaroid img { width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: 12px; border: 2px solid var(--ink); background: #fff; }
 .polaroid--1 { left: 6%; top: 40px; transform: rotate(-7deg); z-index: 1; background: var(--pink); }
 .polaroid--2 { right: 0; top: 0; transform: rotate(5deg); z-index: 2; background: var(--sky); }
 .polaroid--3 { left: 26%; top: 200px; transform: rotate(-1deg); z-index: 2; background: var(--mint); }
@@ -231,7 +231,7 @@ button, input, select, textarea { font: inherit; }
 .pcard { display: flex; flex-direction: column; transition: transform .15s ease, box-shadow .15s ease; }
 .pcard:hover { transform: translate(-3px, -3px); box-shadow: var(--sh-lg); }
 .pcard__img { position: relative; display: block; text-decoration: none; aspect-ratio: 1 / .9; border-bottom: var(--bw) solid var(--ink); overflow: hidden; }
-.pcard__img img { width: 100%; height: 100%; object-fit: contain; padding: 1rem 1rem .6rem; mix-blend-mode: multiply; transition: transform .3s ease; }
+.pcard__img { padding: .85rem; } .pcard__img img { width: 100%; height: 100%; object-fit: contain; padding: .5rem; background: #fff; border: 2px solid var(--ink); border-radius: 14px; transition: transform .3s ease; }
 .pcard:hover .pcard__img img { transform: scale(1.05) rotate(-1.5deg); }
 .pcard--sun .pcard__img, .gallery__main.pcard--sun { background: var(--sun-2); }
 .pcard--mint .pcard__img, .gallery__main.pcard--mint { background: var(--mint); }
@@ -353,14 +353,14 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; }
 .pdp { padding: 1.6rem 0 3rem; background: var(--cream); border-bottom: var(--bw) solid var(--ink); }
 .pdp__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
 .gallery__main { position: relative; border: var(--bw) solid var(--ink); border-radius: 26px; aspect-ratio: 1; overflow: hidden; box-shadow: var(--sh-lg); }
-.gallery__main img, .gallery__main .ph-img { width: 100%; height: 100%; object-fit: contain; padding: 1.4rem; mix-blend-mode: multiply; }
+.gallery__main { padding: 1.1rem; } .gallery__main img, .gallery__main .ph-img { width: 100%; height: 100%; object-fit: contain; padding: .8rem; background: #fff; border: 2px solid var(--ink); border-radius: 18px; }
 .gallery__sticker { position: absolute; left: 14px; top: 18px; z-index: 2; font-size: .85rem; }
 .gallery__thumbs { display: grid; grid-template-columns: repeat(5, 1fr); gap: .7rem; margin-top: 1.1rem; }
 .gallery__thumb { border: var(--bw) solid var(--ink); background: #fff; border-radius: 14px; padding: .25rem; cursor: pointer; aspect-ratio: 1; box-shadow: var(--sh-sm); transition: transform .12s, box-shadow .12s; }
 .gallery__thumb:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--ink); }
 .gallery__thumb img { width: 100%; height: 100%; object-fit: contain; }
 .gallery__thumb.is-active { background: var(--sun); transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
-.gallery__thumb.is-active img { mix-blend-mode: multiply; }
+
 .pdp__info h1 { font-size: clamp(2rem, 4vw, 3.1rem); margin-top: .5rem; }
 .pricetag { position: relative; display: inline-block; background: var(--sun); border: var(--bw) solid var(--ink); border-radius: 18px 18px 18px 18px; padding: .9rem 1.3rem .8rem 2.6rem; box-shadow: var(--sh); margin: .2rem 0 1.2rem; transform: rotate(-1.2deg); }
 .pricetag::before { content: ""; position: absolute; left: 14px; top: 50%; width: 14px; height: 14px; border: var(--bw) solid var(--ink); border-radius: 50%; background: var(--paper); transform: translateY(-50%); }
