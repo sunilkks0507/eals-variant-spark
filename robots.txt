@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ecoalliedlithiumsolutions.com/sitemap.xml
